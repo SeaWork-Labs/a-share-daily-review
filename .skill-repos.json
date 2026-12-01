@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "A股每日收盘后全维度复盘报告生成，支持五种分析风格，输出自包含HTML报告。"
+}
